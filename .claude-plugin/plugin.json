@@ -1,13 +1,13 @@
 {
   "name": "study-buddy",
   "displayName": "Study Buddy",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "A personal study coach: call \"Study Buddy\" to learn any subject through hands-on sessions in text or voice, with a curriculum and progress log kept in a Claude Doc.",
   "author": {
     "name": "Parth Saini"
   },
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://github.com/parthpilkhann/study-buddy/blob/main/PRIVACY.md",
+  "privacyPolicyUrl": "https://gist.github.com/parthpilkhann/c88347a144a537b0fd43bba204be90f6",
   "keywords": ["study", "learning", "coach", "curriculum", "progress-log", "spaced-repetition"]
 }
