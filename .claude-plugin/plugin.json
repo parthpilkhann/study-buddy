@@ -1,0 +1,11 @@
+{
+  "name": "study-buddy",
+  "displayName": "Study Buddy",
+  "version": "0.3.1",
+  "description": "A personal study coach: call \"Study Buddy\" to learn any subject through hands-on sessions in text or voice, with a curriculum and progress log kept in a Claude Doc.",
+  "author": {
+    "name": "Parth Saini"
+  },
+  "license": "MIT",
+  "keywords": ["study", "learning", "coach", "curriculum", "progress-log", "spaced-repetition"]
+}
