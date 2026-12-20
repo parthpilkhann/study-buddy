@@ -7,5 +7,6 @@
     "name": "Parth Saini"
   },
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["study", "learning", "coach", "curriculum", "progress-log", "spaced-repetition"]
 }
