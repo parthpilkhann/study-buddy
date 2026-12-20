@@ -8,5 +8,6 @@
   },
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/parthpilkhann/study-buddy/blob/main/PRIVACY.md",
   "keywords": ["study", "learning", "coach", "curriculum", "progress-log", "spaced-repetition"]
 }
