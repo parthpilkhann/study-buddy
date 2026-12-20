@@ -48,6 +48,10 @@ The doc is named "<Subject> Study Log — <Your name>" and has two tabs.
 - **Sends:** nothing to any outside service. When web search is turned on in Claude, it uses Claude's built-in web search to check current syllabi, exam patterns and job requirements, and lists its sources in the Curriculum tab.
 - **Runs:** no code, scripts, hooks or connectors. The plugin is three skills, which are written instructions Claude follows.
 
+## Privacy
+
+Study Buddy keeps your study data only in a Claude Doc in your own account. Read the full [Privacy policy](https://github.com/parthpilkhann/study-buddy/blob/main/PRIVACY.md).
+
 ## Notes
 
 - **Scores** (exercise, drill out of 5, readiness out of 10) are written to the log only. In chat you get honest feedback in words, and the numbers only when you ask.
