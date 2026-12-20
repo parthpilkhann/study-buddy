@@ -21,7 +21,7 @@ Study Buddy only starts when you call it by name, so your other chats stay untou
 
 ## The Study Log doc
 
-The doc is named "<Subject> Study Log — <Your name>" and has two tabs.
+The doc is named "[Subject] Study Log — [Your name]" and has two tabs.
 
 - **Progress Log**
   - **Current Status:** module, progress, top weak spots, project, target date, readiness score and pace. It is updated every session.
@@ -50,7 +50,7 @@ The doc is named "<Subject> Study Log — <Your name>" and has two tabs.
 
 ## Privacy
 
-Study Buddy keeps your study data only in a Claude Doc in your own account. Read the full [Privacy policy](https://github.com/parthpilkhann/study-buddy/blob/main/PRIVACY.md).
+Study Buddy keeps your study data only in a Claude Doc in your own account. Read the full [Privacy policy](https://gist.github.com/parthpilkhann/c88347a144a537b0fd43bba204be90f6).
 
 ## Notes
 
